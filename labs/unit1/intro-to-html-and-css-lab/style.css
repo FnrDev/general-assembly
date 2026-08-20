@@ -1,0 +1,35 @@
+body {
+    background-color: #444;
+}
+
+img { display: block; margin: 0 auto; }
+
+#about-me {
+    color: white;
+}
+
+#name {
+    color: white;
+}
+
+.about-text {
+    color: white;
+    text-align: center;
+}
+
+.header {
+    text-align: center;
+}
+
+#header-about-me {
+    text-decoration: none;
+    color: white;
+}
+
+#header-resume {
+    color: #008001;
+}
+
+.footer-social {
+    color: #008001;
+}

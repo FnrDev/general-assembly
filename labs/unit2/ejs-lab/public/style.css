@@ -1,0 +1,14 @@
+body {
+    margin: 0;
+}
+
+nav {
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    display: block;
+}
+
+a {
+    color: rgb(34, 33, 33);
+}

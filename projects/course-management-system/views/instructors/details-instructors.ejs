@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <title><%= instructor.firstName %> <%= instructor.lastName %></title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <%- include('../partials/navbar') %>
+    <%- include('../partials/sidebar') %>
+
+    <main>
+        <a class="back-link" href="/instructors">← Back to instructors</a>
+
+        <header class="page-head">
+            <div>
+                <span class="card-code"><%= instructor.staffNumber %></span>
+                <h1><%= instructor.firstName %> <%= instructor.lastName %></h1>
+            </div>
+
+            <% if (user && user.role === 'admin') { %>
+                <div class="page-head-actions">
+                    <a class="btn btn-ghost" href="/instructors/<%= instructor._id %>/edit">Edit</a>
+                    <%- include('../partials/delete-confirmation', {
+                        confirmId: 'delete-instructor-confirmation',
+                        action: `/instructors/${instructor._id}?_method=DELETE`,
+                        title: 'Delete instructor?',
+                        message: `${instructor.firstName} ${instructor.lastName} will be marked as inactive.`,
+                        confirmLabel: 'Delete instructor'
+                    }) %>
+                </div>
+            <% } %>
+        </header>
+
+        <dl class="facts">
+            <div>
+                <dt>Staff number</dt>
+                <dd><%= instructor.staffNumber %></dd>
+            </div>
+            <div>
+                <dt>Status</dt>
+                <dd><%= instructor.status %></dd>
+            </div>
+        </dl>
+
+        <section class="roster">
+            <h2>Courses taught (<%= courses.length %>)</h2>
+
+            <% if (courses.length === 0) { %>
+                <p class="empty">This instructor isn't teaching any courses yet.</p>
+            <% } else { %>
+                <ul class="card-grid">
+                    <% courses.forEach(course => { %>
+                        <li class="card">
+                            <header class="card-head">
+                                <span class="card-code"><%= course.code %></span>
+                            </header>
+
+                            <h2 class="card-title">
+                                <a href="/courses/<%= course._id %>"><%= course.name %></a>
+                            </h2>
+
+                            <p class="card-desc"><%= course.description %></p>
+
+                            <footer class="card-meta">
+                                <span><%= course.credits %> credits</span>
+                                <span><%= course.enrolledCount || 0 %> / <%= course.capacity %> seats</span>
+                            </footer>
+                        </li>
+                    <% }) %>
+                </ul>
+            <% } %>
+        </section>
+    </main>
+</body>
+</html>

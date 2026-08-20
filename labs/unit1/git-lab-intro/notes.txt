@@ -1,0 +1,9 @@
+Github Lab:
+
+1. What is the first command you awlays need to initialize a git repository?
+A: git init
+
+2. You see your friend pushed code to their repository with the following commit message "done!". Is this a good commit message? why or why not?
+A: the commit message not clear
+
+ahmed
