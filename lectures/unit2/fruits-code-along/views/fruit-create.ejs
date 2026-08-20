@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <%- include('./partials/navbar.ejs') %>
+    <h1>Create Fruit</h1>
+
+    <form method="post" action="/fruits">
+        <label for="name">Fruit name</label>
+        <input name="name" type="text">
+
+        <br>
+        <br>
+        <label for="isReadyToEat">Is ready to eat:</label>
+        <input name="isReadyToEat" type="checkbox">
+
+        <button>Create Fruit</button>
+    </form>
+</body>
+</html>

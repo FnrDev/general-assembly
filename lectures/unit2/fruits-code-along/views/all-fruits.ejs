@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <%- include('./partials/navbar.ejs') %>
+    <h1>All fruits</h1>
+    <ul>
+        <% for(let fruit of fruits) { %>
+            <li>Fruit name: <%= fruit.name %></li>
+            <li>Is ready to eat: <%= fruit.isReadyToEat %></li>
+            <a href="/fruits/<%= fruit._id %>">Go to fruite</a>
+            <br>
+            <br>
+        <% } %>
+    </ul>
+</body>
+</html>

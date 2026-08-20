@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>All books</h1>
+
+    <% for(let book of books) { %>
+        <p>Title: <%= book.title %></p>
+        <p>Rating: <%= book.rating %></p>
+        <p>Author name: <%= book.author.firstName + ' ' + book.author.lastName %></p>
+        <hr>
+    <% } %>
+</body>
+</html>

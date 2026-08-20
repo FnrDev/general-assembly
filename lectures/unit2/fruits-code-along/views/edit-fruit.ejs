@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1><%= fruit.name %> Edit</h1>
+    <form action="/fruits/<%= fruit._id %>/edit?_method=PUT" method="post">
+        <label for="name">Fruit name</label>
+        <input name="name" value="<%= fruit.name %>" type="text">
+
+        <br>
+        <br>
+        <label for="isReadyToEat">Is ready to eat</label>
+        <input type="checkbox" name="isReadyToEat" <%= fruit.isReadyToEat ? 'checked' : '' %>>
+
+        <button>Edit fruit</button>
+    </form>
+</body>
+</html>

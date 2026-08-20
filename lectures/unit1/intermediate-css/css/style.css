@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Londrina+Shadow&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+#here-in-bahrain-box {
+    background-color: green;
+    height: 200px;
+    width: 300px;
+    padding: 20px;
+}
+
+.btn-base {
+    background-color: rgb(167, 7, 23);
+    width: 343px;
+    height: 48px;
+    color: #FFF;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    padding: 12px 48px;
+    transition: all .4s;
+    margin-left: 10px;
+}
+
+.btn-base:hover {
+    background-color: rgb(126, 4, 16);
+    cursor: pointer;
+}
+
+.btn-base:disabled {
+    background-color: grey;
+    cursor: not-allowed;
+}
+
+.btn-base:active {
+    color: white;
+    background-color: black;
+}
+
+.btn-base:disabled:active {
+    background-color: grey;
+    cursor: not-allowed;
+}
+
+#big-div {
+    background-color: green;
+    height: 200px;
+    width: 300px;
+}
+
+#baby-div {
+    background-color: blue;
+    width: 50vw;
+}

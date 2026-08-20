@@ -1,0 +1,41 @@
+body {
+    --ga-color: rgb(228, 31, 38);
+    --ga-black: #222222
+}
+
+nav a {
+  color: white;
+  border: solid lightblue 2px;
+  /* top right bottom left */
+  padding: 2px 20px 2px 20px;
+  margin: 0 0 0 10px;
+  text-decoration: none;
+  background-color: rgb(101, 101, 232);
+  border-radius: 10px;
+}
+
+h2 {
+  background-color: purple;
+  text-align: center;
+}
+.main-projects {
+  background-color: blue;
+}
+.finished-skills {
+  background-color: green;
+}
+#about-me {
+  background-color: var(--ga-color);
+}
+#projects-section {
+    border: solid var(--ga-black) 10px;
+}
+
+#paragraph-text {
+    line-height: 1.5;
+}
+
+#welcome-text {
+    color: blue;
+    font-weight: bold;
+}

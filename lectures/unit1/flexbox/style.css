@@ -1,0 +1,50 @@
+#flex-container {
+  width: 100%;
+  height: 100vh;
+  border: solid;
+
+  /* first properity to add */
+  display: flex;
+
+  /* row is default */
+  /* flex-direction: row; */
+  
+  /* align items in center in MAIN axis */
+  justify-content: space-between;
+
+  /* align items in CROSS axis */
+  align-items: center;
+
+  /* go to next line when screen get smaller */
+  flex-wrap: wrap;
+}
+
+.flex-item {
+  height: 50px;
+  width: 50px;
+  text-align: center;
+}
+
+#item-1 {
+  background-color: red;
+}
+
+#item-2 {
+  background-color: blue;
+}
+
+#item-3 {
+  background-color: purple;
+}
+
+#item-4 {
+  background-color: green;
+}
+
+#item-5 {
+  background-color: yellow;
+}
+
+#item-6 {
+  background-color: aqua;
+}
